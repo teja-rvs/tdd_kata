@@ -9,8 +9,12 @@ describe StringCalculator do
       expect(subject.add("")).to be_zero
     end
 
-    it "return same number when single number is passed" do
+    it "returns same number when single number is passed" do
       expect(subject.add("1")).to eq(1)
+    end
+
+    it "returns sum for two numbers" do
+      expect(subject.add("1, 2")).to eq(3)
     end
   end
 end
